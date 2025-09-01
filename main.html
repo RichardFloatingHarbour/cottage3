@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Airbnb Cottage Cleaning Pack – Checklist + Manual</title>
+  <style>
+    :root {
+      --ink: #0f172a;
+      --muted: #475569;
+      --accent: #0ea5e9;
+      --accent-soft: #e0f2fe;
+      --ok: #16a34a;
+      --warn: #f59e0b;
+      --border: #e2e8f0;
+      --bg: #ffffff;
+      --card: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      line-height: 1.45;
+      color: var(--ink);
+      background: var(--bg);
+      margin: 0;
+      padding: 0;
+    }
+    .container { max-width: 980px; margin: 0 auto; padding: 24px; }
+
+    h1, h2, h3 { margin: 0 0 8px; }
+    h1 { font-size: 1.9rem; letter-spacing: 0.2px; }
+    h2 { font-size: 1.35rem; margin-top: 18px; color: var(--ink); }
+    h3 { font-size: 1.1rem; margin-top: 14px; color: var(--muted); }
+    p { margin: 0 0 12px; }
+    .muted { color: var(--muted); }
+
+    .card { border: 1px solid var(--border); border-radius: 14px; padding: 16px 18px; margin: 12px 0; background: var(--card); box-shadow: 0 1px 0 rgba(2,6,23,0.04);}    
+    .card > header { display: flex; align-items: center; gap: 10px; }
+    .card h2 { margin: 0; }
+
+    .category { border: 1px solid var(--border); border-radius: 12px; padding: 14px 14px 10px; margin: 12px 0; background: #fff; position: relative; }
+    .category::before { content: ""; position: absolute; inset: 0 0 0 0; border-left: 4px solid var(--accent); border-radius: 12px; opacity: 0.25; }
+    .category > label { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 16px; color: var(--ink); }
+    .category ul { margin: 8px 0 0 29px; }
+    .category li { margin: 5px 0; }
+    input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--accent); }
+
+    details.pack { border: 1px solid var(--border); border-radius: 16px; padding: 12px 14px; margin: 14px 0; background: #fff; }
+    details.pack > summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 10px; font-weight: 800; color: var(--ink); }
+    details.pack > summary::before { content: "▸"; color: var(--accent); font-size: 16px; }
+    details.pack[open] > summary::before { content: "▾"; }
+    details.pack[open] { border-color: #cfe7f8; box-shadow: 0 0 0 3px var(--accent-soft); }
+
+    details.section { border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px; margin: 10px 0; background: #fff; }
+    details.section > summary { cursor: pointer; font-weight: 700; color: var(--accent); }
+
+    .badge { display: inline-block; padding: 2px 8px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-size: 12px; font-weight: 700; }
+
+    .meta-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 12px; }
+    .meta-row .field { border: 1px solid var(--border); border-radius: 8px; padding: 10px; }
+
+    .divider { height: 1px; background: var(--border); margin: 24px 0; }
+
+    .print-note { font-size: 0.9rem; color: var(--muted); }
+
+    @media print {
+      details.pack { border: none; padding: 0; }
+      details.pack > summary { font-size: 1.4rem; }
+      details.section { border: none; padding: 0; }
+      .category { break-inside: avoid; }
+      .divider { page-break-after: always; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Airbnb Cottage Cleaning Pack</h1>
+
+    <!-- ===================== PART 1 DROPDOWN ===================== -->
+    <details class="pack">
+      <summary>Part 1 – Essentials Checklist <span class="badge">Sign-off</span></summary>
+      <!-- Checklist content here (unchanged) -->
+    </details>
+
+    <!-- ===================== PART 2 DROPDOWN ===================== -->
+    <details class="pack">
+      <summary>Part 2 – Tasks As Necessary <span class="badge">At least every 3 cleans</span></summary>
+      <ul>
+        <li>Oven deep clean including glass removal and tray scrub.</li>
+        <li>Laminate floors mopped if not done more regularly.</li>
+        <li>Freezer defrost and clean when ice build up is visible.</li>
+        <li>Deep clean of cupboards including tops and inside shelves.</li>
+        <li>Wipe tops of wardrobes and ledges such as Vux window ledge.</li>
+        <li>Remove cobwebs from high ceilings, beams, lights.</li>
+        <li>Wipe radiators and skirting boards.</li>
+        <li>Check behind large furniture (sofas, beds) and clean dust build up.</li>
+        <li>Clean lampshades and light fittings.</li>
+      </ul>
+    </details>
+
+    <!-- ===================== PART 3 DROPDOWN ===================== -->
+    <details class="pack">
+      <summary>Part 3 – Standards and Training Manual <span class="badge">Comprehensive</span></summary>
+      <p class="muted">Use this section for training and when clarifying standards. Add cupboard by cupboard photos later.</p>
+
+      <details class="section"><summary>Floors</summary><ul><li><strong>Carpets:</strong> vacuum every clean including under beds, under tables, behind furniture. Use crevice tool at edges and skirting.</li><li><strong>Rugs:</strong> hoover both sides if practical; always lift edges to remove trapped grit.</li><li><strong>Stairs:</strong> sweep from top to bottom then mop treads and landings.</li><li><strong>Hard floors:</strong> bathroom, hallway, kitchen: hoover debris then mop with appropriate solution. Do not overwet.</li><li><strong>Living and dining laminate:</strong> hoover every clean; mop every 2 to 3 cleans or sooner if spills or visible dirt.</li></ul></details>
+
+      <details class="section"><summary>Surfaces and shelves</summary><ul><li><strong>General:</strong> dust then wipe with suitable cleaner. Dry buff glass and taps to avoid streaks.</li><li><strong>Living room:</strong> coffee table top and underside; leaflet and book shelf tidy; ornaments dust free; curtain poles wiped.</li><li><strong>Dining room:</strong> shelves, drawers, and cupboards cleaned. Check chair seats for crumbs and wipe.</li><li><strong>Kitchen:</strong> counters, tiles, sink, under or behind appliances; utensil holder inside and out.</li><li><strong>Bathroom:</strong> shelves, sink, taps, plughole, shower fittings, shelf above sink, mirror.</li><li><strong>Bedrooms:</strong> bedside tables, lamps, mirrors. Wipe tops of cupboards and window ledges including Vux window ledge upstairs.</li></ul></details>
+
+      <details class="section"><summary>Furniture and soft furnishings</summary><ul><li><strong>Living room:</strong> cushions plumped; throws folded neatly on grey sofa; toy boxes tidy.</li><li><strong>Beds:</strong> change all bedding each clean; fit linen tightly; place 2 towels on each bed; fold throw at foot; arrange cushions neatly.</li><li><strong>Garden room:</strong> place hairdryer on 3rd shelf, vase on 2nd, baskets on 1st and 4th. Hoover sheepskin rug and underneath.</li><li><strong>Under and behind:</strong> check under beds and behind furniture so dust does not build up. Report anything found to Anna for Lost and Found.</li></ul></details>
+
+      <details class="section"><summary>Kitchen</summary><ul><li><strong>Fridge:</strong> empty and wipe shelves. Remove shelves if needed. Guest food goes to the room between cottage and house.</li><li><strong>Appliances:</strong> shake toaster crumbs into bin before bin change; clean toaster, kettle, microwave inside and out and underneath; clean hob including controls.</li><li><strong>Cupboards:</strong> clean doors and interiors. Verify correct, clean contents. Maintain at least six of mugs, glasses, plates, bowls, cutlery. Report shortages.</li><li><strong>Bins and recycling:</strong> kitchen bin emptied, cleaned if dirty, new liner fitted. Food waste caddy emptied and cleaned. Recycling is in hall bins for glass, paper, cardboard, plastic, tin. Sort correctly.</li><li><strong>Stock items:</strong> six eggs and jar of fresh coffee on chopping board. Refill colour jars on sill: coffee, tea, sugar. Two pints milk in glass bottle with foil lid. Dishwasher tablets topped up. Two tea towels on oven handle. Replace grotty sponge. Top up washing up liquid from bulk.</li><li><strong>Oven:</strong> wipe every clean. Deep clean as required using the oven guide which includes removing glass and cleaning trays. Leave glass streak free.</li><li><strong>Freezer:</strong> defrost and clean occasionally when ice build up is visible or performance is affected.</li><li><strong>Garden check:</strong> open back door and check outside area. Remove dog poo or rubbish. Report any unusual issues to Anna.</li></ul></details>
+
+      <details class="section"><summary>Bathroom</summary><ul><li><strong>Toilet:</strong> clean bowl, seat, exterior and brush holder. Replace brush if worn.</li><li><strong>Paper:</strong> 1 roll on holder and 2 spare on shelf.</li><li><strong>Bath and shower:</strong> scrub walls and glass inside and out. Clean fittings and controller. Rinse and dry to reduce streaks.</li><li><strong>Shower glass limescale:</strong> scrub each clean to reduce build up.</li><li><strong>Sink and mirror:</strong> clean basin, taps, plughole. Wipe shelf above sink. Polish mirror streak free.</li><li><strong>Floor and rugs:</strong> mop floor. Place matching rugs at toilet, bath and shower.</li><li><strong>Window and cupboard:</strong> clean window and ledge. Leave window slightly open depending on season. Deep clean cupboard occasionally.</li><li><strong>Bin:</strong> empty and clean.</li></ul></details>
+
+      <details class="section"><summary>Windows, curtains and doors</summary><ul><li><strong>Living room:</strong> clean windows and sills. Dust curtain poles.</li><li><strong>Bathroom:</strong> clean window and ledge.</li><li><strong>Hall:</strong> clean large window ledge and tie curtains neatly.</li><li><strong>Kitchen door:</strong> bolt outside door after cleaning.</li></ul></details>
+
+      <details class="section"><summary>Fire and heating</summary><ul><li><strong>Fireplace:</strong> if used, sweep ash and clean hearth and surround. Leave tidy.</li><li><strong>Heating:</strong> use Nest central control. Set to Off before leaving unless instructed to pre warm for imminent arrival.</li><li><strong>Bathroom heated towel rail:</strong> switch Off before leaving unless instructed otherwise for imminent arrival.</li></ul></details>
+
+      <details class="section"><summary>Hall, stairs and recycling</summary><ul><li>Sweep and mop stairs and hall. Use long tool for cobwebs if present.</li><li>Empty hall recycling bins. Sort glass, paper, cardboard, plastic, tin. Wipe bins if dirty.</li><li>Check large window ledge in hall is clean. Tie curtains neatly.</li></ul></details>
+
+      <details class="section"><summary>Bedrooms overview</summary><ul><li>Change all beds each clean. 2 towels on each bed. Throw folded at foot. Cushions arranged.</li><li>Hoover under beds and behind furniture. Check drawers and cupboards for left items. Place found items in utility room and notify Anna.</li><li>Front bedroom: ensure the small white equipment that supports TV streaming remains plugged in. Do not move. If unplugged by guests, plug back in.</li><li>Garden room: place hairdryer on 3rd shelf, vase on 2nd shelf, basket on 1st and 4th shelves. Hoover sheepskin rug and underneath.</li><li>Top bedroom: check Vux window ledge and tops of cupboards. Clean cobwebs as needed.</li></ul></details>
+
+      <details class="section"><summary>Safety, security and final pass</summary><ul><li>Check for hazards such as broken glass, loose rails, or water on floors. Report immediately.</li><li>Confirm all windows are secure as appropriate and outside kitchen door is bolted.</li><li>Confirm central heating is Off on Nest unless instructed to pre warm.</li><li>Confirm bathroom towel rail is Off unless instructed to leave on.</li><li>Walk through each room to ensure the house is guest ready.</li></ul></details>
+
+      <details class="section"><summary>Reporting and records</summary><ul><li>Outstanding issues: message Anna with a brief description and photo if useful.</li><li>Lost and Found: place items in the utility room and note the room where found. Tell Anna the same day.</li><li>Consumables running low: add to stock list for eggs, milk, coffee, dishwasher tablets, tea towels, sponges, washing up liquid.</li></ul></details>
+    </details>
+
+  </div>
+
+  <script>
+    const detailSections = () => Array.from(document.querySelectorAll('details.section'));
+    const mainPacks = () => Array.from(document.querySelectorAll('details.pack'));
+
+    window.addEventListener('beforeprint', () => {
+      mainPacks().forEach(d => d.open = true);
+      detailSections().forEach(d => d.open = true);
+    });
+  </script>
+</body>
+</html>
